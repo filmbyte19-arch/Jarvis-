@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Jarvis</string>
+    <string name="tagline">Personal Voice AI · Strict Silence Protected</string>
+
+    <!-- Navigation -->
+    <string name="nav_core">Core</string>
+    <string name="nav_history">Chat</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_privacy">Privacy</string>
+
+    <!-- Strict Silence Control -->
+    <string name="master_stop">STOP</string>
+    <string name="master_stop_subtitle">Instant Silent Override</string>
+    <string name="wake_talk">TALK</string>
+    <string name="wake_talk_subtitle">Activate Voice</string>
+    <string name="status_silent_mode">SILENT MODE</string>
+    <string name="status_wake_listening">WAKE-WORD ONLY</string>
+    <string name="status_active_listening">LISTENING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_thinking">PROCESSING</string>
+    <string name="status_mic_off">MIC OFF</string>
+    <string name="silent_rule_banner">Speaks only after \"Talk\" · Silenced instantly on \"Stop\"</string>
+    <string name="ai_firebase_notice">Sample AI Mode — Enable Firebase AI Logic for live Gemini responses.</string>
+
+    <!-- Wake-Word Foreground Service -->
+    <string name="wake_service_channel_name">Jarvis Wake-Word Monitor</string>
+    <string name="wake_service_channel_desc">Minimal on-device indicator while listening solely for \"Talk\" or \"Stop\".</string>
+    <string name="wake_service_title_silent">Jarvis · Silent Mode</string>
+    <string name="wake_service_text_silent">On-device wake-word only (\"Talk\"). Zero audio uploaded.</string>
+    <string name="wake_service_title_active">Jarvis · Active</string>
+    <string name="wake_service_text_active">Listening for commands or \"Stop\" to silence immediately.</string>
+    <string name="wake_service_action_stop">Force Silent</string>
+
+    <!-- Common Actions -->
+    <string name="action_approve">Approve Once</string>
+    <string name="action_deny">Deny</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_grant_mic">Enable Mic</string>
+    <string name="action_send_command">Send command</string>
+    <string name="command_placeholder">Type a command or say \"Talk\"…</string>
+    <string name="cd_avatar_active">Jarvis holographic avatar in active voice mode</string>
+    <string name="cd_avatar_silent">Jarvis holographic avatar in silent standby mode</string>
+    <string name="cd_stop_override">Master Stop override button — immediately silence Jarvis and cancel active tasks</string>
+    <string name="cd_talk_wake">Activate voice mode as if saying Talk</string>
+</resources>
